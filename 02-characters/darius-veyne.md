@@ -31,6 +31,18 @@ Tous les survivants n'ont pas suivi le même chemin : certains sont restés dans
 
 Cette trahison a profondément ébranlé sa confiance envers les institutions. Darius ne regrette pas d'avoir désobéi ; il regrette de ne pas avoir réussi à sauver davantage de ses hommes.
 
+### Son bras droit — mentor et frère d'armes
+
+L'homme qui occupait le poste de second auprès de Darius était également son mentor et son plus proche frère d'armes. Plus âgé que lui, il l'avait pris sous son aile alors que Darius était encore un jeune officier. Au fil des années, leur relation avait évolué : d'une relation entre un officier expérimenté et un jeune capitaine, elle était devenue une amitié fondée sur le respect et la confiance.
+
+Il connaissait les forces et les faiblesses de Darius, osait le contredire et pouvait lui dire qu'il avait tort sans provoquer de conflit. Il était l'une des rares personnes auprès desquelles Darius n'avait pas besoin de justifier chacune de ses décisions.
+
+Lors de l'opération qui a conduit à la trahison du commandement, il a compris avant beaucoup d'autres que leur unité était destinée à servir de sacrifice. Il a soutenu la décision de Darius de désobéir et de tenter de sauver les soldats. Il est mort pendant la retraite, contribuant à permettre à une partie de l'unité de s'échapper.
+
+Sa perte a laissé Darius sans son égal, son repère et son interlocuteur le plus fiable. Elle a renforcé sa difficulté à déléguer les décisions importantes et sa réticence à devenir émotionnellement dépendant d'autrui. Elle n'est toutefois pas à l'origine de toutes ses difficultés affectives : son rapport distant à l'intimité existait déjà.
+
+Son nom, son âge exact et les détails de leur histoire restent à définir.
+
 ## Personnalité
 
 Darius est pragmatique, indépendant, ironique, perspicace et difficile à impressionner. Il sait se battre, négocier, mentir et reconnaître les situations dangereuses.
@@ -106,6 +118,7 @@ Après la découverte de son contrat, la confiance est profondément compromise.
 ## Éléments restant à développer
 
 - Composition et histoire du petit groupe de compagnons.
+- Nom, âge exact et histoire détaillée de son ancien bras droit.
 - Détails administratifs du départ de l'armée et identité du noble impliqué dans la trahison.
 - Détails physiques définitifs.
 - Origine familiale et jeunesse.
