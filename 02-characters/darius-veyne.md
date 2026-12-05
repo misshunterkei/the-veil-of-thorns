@@ -13,11 +13,21 @@
 
 ## Situation actuelle
 
-Darius travaille avec un petit groupe de compagnons de confiance plutôt qu'avec une véritable compagnie militaire. Ils l'accompagnent depuis plusieurs années. Leur loyauté repose sur les expériences partagées et la confiance mutuelle, non sur une hiérarchie rigide. Chacun possède ses compétences et ses propres intérêts.
+Darius travaille avec un petit groupe de trois compagnons réguliers plutôt qu'avec une véritable compagnie militaire. Leur loyauté repose sur les expériences partagées et la confiance mutuelle, non sur une hiérarchie rigide. Chacun possède ses compétences et ses propres intérêts.
 
 Darius coordonne les missions, mais ne se comporte pas en seigneur envers ses compagnons. Il veille à leur rémunération et à leur sécurité matérielle. Il les considère comme ses proches, même s'il ne l'exprime pas facilement.
 
 Il accepte différents contrats : missions militaires, escortes, protections, récupérations et opérations plus discrètes.
+
+### Ses compagnons actuels
+
+Le cercle proche de Darius est volontairement restreint. Il comprend trois personnes :
+
+- **Robin :** ancien soldat ayant servi sous les ordres de Darius. Il a survécu à l'opération qui a provoqué le départ de ce dernier et a choisi de quitter l'armée. Il fait partie des compagnons de longue date.
+- **Aliénor :** ancienne soldate devenue éclaireuse. Elle a elle aussi quitté l'armée. Indépendante et observatrice, elle connaît Darius depuis cette période et n'hésite pas à contester ses décisions.
+- **Éloi :** compagnon rencontré après le départ de Darius de l'armée. Spécialiste des serrures, des mécanismes et de la récupération d'objets. Il apporte une compétence complémentaire au groupe.
+
+Leurs âges, leurs apparences et leurs histoires personnelles restent à définir.
 
 ## Passé militaire
 
@@ -27,13 +37,13 @@ Il a refusé d'abandonner ses hommes. Prenant le commandement de fait, il a orga
 
 Le commandement a ensuite présenté l'opération comme un échec provoqué par l'insubordination de Darius. On lui a reproché d'avoir abandonné sa position, compromis la mission et causé la mort de soldats. Il a refusé de signer le rapport officiel et a quitté l'armée. Les modalités administratives exactes de son départ restent à préciser.
 
-Tous les survivants n'ont pas suivi le même chemin : certains sont restés dans l'armée, tandis que d'autres l'ont quittée comme lui. Quelques-uns de ceux qui sont partis ont pu devenir ses compagnons actuels.
+Tous les survivants n'ont pas suivi le même chemin : certains sont restés dans l'armée, tandis que d'autres l'ont quittée comme lui. Robin et Aliénor font partie de ceux qui ont choisi de partir. Éloi, lui, a rejoint Darius plus tard.
 
 Cette trahison a profondément ébranlé sa confiance envers les institutions. Darius ne regrette pas d'avoir désobéi ; il regrette de ne pas avoir réussi à sauver davantage de ses hommes.
 
-### Son bras droit — mentor et frère d'armes
+### Gaspard — son ancien bras droit, mentor et frère d'armes
 
-L'homme qui occupait le poste de second auprès de Darius était également son mentor et son plus proche frère d'armes. Plus âgé que lui, il l'avait pris sous son aile alors que Darius était encore un jeune officier. Au fil des années, leur relation avait évolué : d'une relation entre un officier expérimenté et un jeune capitaine, elle était devenue une amitié fondée sur le respect et la confiance.
+Gaspard occupait le poste de second auprès de Darius était également son mentor et son plus proche frère d'armes. Plus âgé que lui, il l'avait pris sous son aile alors que Darius était encore un jeune officier. Au fil des années, leur relation avait évolué : d'une relation entre un officier expérimenté et un jeune capitaine, elle était devenue une amitié fondée sur le respect et la confiance.
 
 Il connaissait les forces et les faiblesses de Darius, osait le contredire et pouvait lui dire qu'il avait tort sans provoquer de conflit. Il était l'une des rares personnes auprès desquelles Darius n'avait pas besoin de justifier chacune de ses décisions.
 
@@ -41,7 +51,7 @@ Lors de l'opération qui a conduit à la trahison du commandement, il a compris 
 
 Sa perte a laissé Darius sans son égal, son repère et son interlocuteur le plus fiable. Elle a renforcé sa difficulté à déléguer les décisions importantes et sa réticence à devenir émotionnellement dépendant d'autrui. Elle n'est toutefois pas à l'origine de toutes ses difficultés affectives : son rapport distant à l'intimité existait déjà.
 
-Son nom, son âge exact et les détails de leur histoire restent à définir.
+Son âge exact et les détails de son histoire restent à définir.
 
 ## Personnalité
 
@@ -117,8 +127,8 @@ Après la découverte de son contrat, la confiance est profondément compromise.
 
 ## Éléments restant à développer
 
-- Composition et histoire du petit groupe de compagnons.
-- Nom, âge exact et histoire détaillée de son ancien bras droit.
+- Âges, apparences et histoires personnelles de Robin, Aliénor et Éloi.
+- Âge exact et histoire détaillée de Gaspard.
 - Détails administratifs du départ de l'armée et identité du noble impliqué dans la trahison.
 - Détails physiques définitifs.
 - Origine familiale et jeunesse.
