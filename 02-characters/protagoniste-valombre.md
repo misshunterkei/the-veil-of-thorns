@@ -5,11 +5,11 @@
 ## Identité
 
 - **Nom :** [Prénom personnalisable] Valombre
-- **Âge :** 25 ans
+- **Âge :** 26 ans
 - **Origine :** Caldérane
 - **Famille :** Maison Valombre, ancienne famille aristocratique déchue
 - **Statut :** aristocrate
-- **Situation initiale :** revient à Valdoren après quinze années passées loin de la capitale
+- **Situation initiale :** revient à Valdoren après dix années passées loin de la capitale
 - **Particularité narrative :** porteuse potentielle d'une capacité liée au Voile, dont elle ignore initialement la nature
 
 Le joueur personnalise uniquement son prénom et son apparence. Son nom de famille, son histoire, sa personnalité, ses relations et ses motivations sont fixes.
@@ -17,13 +17,13 @@ Le joueur personnalise uniquement son prénom et son apparence. Son nom de famil
 ## Histoire familiale
 
 ### Lady Isolde Valombre — sa mère
-Exécutée quinze ans avant le début de l'histoire après avoir été accusée de pratiquer une magie interdite. Cultivée et passionnée par les textes anciens, elle se serait intéressée aux origines de la magie et aurait découvert une vérité concernant le Serment des Cendres. Les raisons exactes de sa condamnation restent à établir.
+Exécutée dix ans avant le début de l'histoire après avoir été accusée de pratiquer une magie interdite. Cultivée et passionnée par les textes anciens, elle se serait intéressée aux origines de la magie et aurait découvert une vérité concernant le Serment des Cendres. Les raisons exactes de sa condamnation restent à établir.
 
 ### Lord Alaric Valombre — son père
 Disparu après avoir été accusé de conspiration contre la Couronne. Réservé et protecteur, il aurait pris des précautions pour protéger sa fille avant sa disparition. Son sort demeure inconnu.
 
 ### Enfance
-La protagoniste avait dix ans lors de l'exécution de sa mère. Après la disparition de son père, elle a été confiée à des membres éloignés de sa famille et a grandi loin de Valdoren, avec une connaissance fragmentaire des événements.
+La protagoniste avait seize ans lors de l'exécution de sa mère. Après la disparition de son père, elle a été confiée à des membres éloignés de sa famille et a vécu loin de Valdoren, avec une connaissance fragmentaire des événements.
 
 La Maison Valombre n'a pas été entièrement rayée de la noblesse, mais sa disgrâce a entraîné la confiscation partielle de ses terres et l'éloignement de plusieurs anciens alliés.
 
@@ -56,7 +56,7 @@ Son retour est volontaire et motivé par deux objectifs :
 ### Élément déclencheur envisagé
 Quelques mois avant le début du récit, elle reçoit un document provenant de l'ancien domaine familial : une lettre incomplète attribuée à son père, retrouvée parmi des effets personnels conservés par un ancien domestique. Elle contient une référence à un document conservé dans les archives royales de Valdoren.
 
-Cette lettre constitue sa première piste concrète depuis quinze ans. Son contenu exact, son authenticité et les circonstances de sa découverte restent à écrire.
+Cette lettre constitue sa première piste concrète depuis dix ans. Son contenu exact, son authenticité et les circonstances de sa découverte restent à écrire.
 
 ### Identité publique
 Elle revient sous son véritable nom : **Lady [Prénom] Valombre**. La Maison Valombre est déchue, mais son nom n'a pas été effacé et elle n'a pas été personnellement condamnée.
@@ -105,7 +105,7 @@ Le récit comporte plusieurs intérêts amoureux masculins, chacun ayant une rel
 
 Les quatre routes actuellement envisagées :
 - **Cassian de Veyrac :** pouvoir, devoir et politique de la Couronne.
-- **Séverin Vael :** connaissance, magie et secrets liés au passé d'Isolde.
+- **Adrien Sombreval :** connaissance, magie et secrets liés au passé d'Isolde.
 - **Darius Veyne :** guerre, loyauté et conséquences des événements aux frontières.
 - **Lucien de Sahran :** diplomatie étrangère, liberté et pactes anciens.
 
