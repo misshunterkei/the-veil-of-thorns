@@ -8,7 +8,7 @@
 - **Âge au début de l'histoire :** 31 ans
 - **Origine :** Caldérane
 - **Milieu familial :** famille modeste, sans titre ni liens particuliers avec la noblesse
-- **Ancienne fonction :** officier dans l'armée de Caldérane
+- **Ancienne fonction :** capitaine dans l'armée de Caldérane
 - **Fonction actuelle :** mercenaire indépendant
 
 ## Situation actuelle
@@ -21,11 +21,15 @@ Il accepte différents contrats : missions militaires, escortes, protections, r�
 
 ## Passé militaire
 
-Darius a servi comme officier dans l'armée de Caldérane. Au cours d'une campagne, son unité a été abandonnée par son commandement afin de préserver les intérêts d'un noble et d'éviter un scandale politique. Plusieurs de ses hommes ont péri. Darius a survécu.
+Darius a servi comme capitaine dans l'armée de Caldérane. Au cours d'une campagne, son unité a été engagée dans une opération menée avec les forces d'une grande maison noble. Lorsque la situation s'est dégradée, les ordres transmis sont devenus contradictoires. Darius a compris que son unité devait rester en arrière pour couvrir la retraite des forces nobles — et qu'elle était, en réalité, destinée à être sacrifiée.
 
-La version officielle a dissimulé les responsabilités des officiers supérieurs. Cette trahison l'a conduit à rompre avec l'armée et a profondément ébranlé sa confiance envers les institutions.
+Il a refusé d'abandonner ses hommes. Prenant le commandement de fait, il a organisé leur retraite et réussi à en sauver une partie. Plusieurs soldats sont néanmoins morts, parmi lesquels son bras droit, un compagnon auquel il était particulièrement attaché.
 
-Les circonstances administratives exactes de son départ — démission, renvoi ou rupture négociée — restent à définir.
+Le commandement a ensuite présenté l'opération comme un échec provoqué par l'insubordination de Darius. On lui a reproché d'avoir abandonné sa position, compromis la mission et causé la mort de soldats. Il a refusé de signer le rapport officiel et a quitté l'armée. Les modalités administratives exactes de son départ restent à préciser.
+
+Tous les survivants n'ont pas suivi le même chemin : certains sont restés dans l'armée, tandis que d'autres l'ont quittée comme lui. Quelques-uns de ceux qui sont partis ont pu devenir ses compagnons actuels.
+
+Cette trahison a profondément ébranlé sa confiance envers les institutions. Darius ne regrette pas d'avoir désobéi ; il regrette de ne pas avoir réussi à sauver davantage de ses hommes.
 
 ## Personnalité
 
@@ -102,7 +106,7 @@ Après la découverte de son contrat, la confiance est profondément compromise.
 ## Éléments restant à développer
 
 - Composition et histoire du petit groupe de compagnons.
-- Circonstances exactes de la trahison militaire et départ de l'armée.
+- Détails administratifs du départ de l'armée et identité du noble impliqué dans la trahison.
 - Détails physiques définitifs.
 - Origine familiale et jeunesse.
 - Nom, structure et doctrine de la faction anti-magie.
