@@ -1,0 +1,128 @@
+# Système de choix et de progression
+
+**Statut :** principes validés ; paramètres chiffrés encore à définir.
+
+Ce document rassemble les décisions validées concernant les choix, les relations, la progression des objectifs et le profil de personnalité de la protagoniste. Les valeurs et formules non encore approuvées sont explicitement signalées comme provisoires ou à définir.
+
+## 1. Trois catégories de choix
+
+Les choix proposés au joueur appartiennent à trois catégories distinctes.
+
+### Choix à conséquences mécaniques
+
+Ils peuvent modifier une ou plusieurs jauges relationnelles, faire progresser un objectif ou déclencher une variable narrative. Ils doivent correspondre à des décisions qui ont un véritable poids dans la scène ou dans l'intrigue.
+
+Un même choix peut améliorer une jauge et en diminuer une autre.
+
+### Choix narratifs
+
+Ils permettent au joueur de choisir une réponse, une réaction ou une manière de s'exprimer sans modifier directement les jauges ni les variables de progression. Ils servent à incarner la protagoniste et à donner de la liberté dans les échanges.
+
+### Choix de personnalité
+
+Ils alimentent le profil de personnalité consultable dans le carnet. Ils n'ont aucune conséquence sur les jauges relationnelles, les dialogues, les événements ou les fins. Leur fonction est strictement informative.
+
+Toutes les réponses ne doivent donc pas produire un changement chiffré. Les choix sans conséquence mécanique sont pleinement assumés.
+
+## 2. Jauges relationnelles
+
+Chaque prétendant possède quatre jauges relationnelles indépendantes, visibles sous forme numérique dans le carnet de la protagoniste :
+
+- **Attirance**
+- **Confiance**
+- **Compatibilité**
+- **Compréhension**
+
+Les jauges sont distinctes : une relation peut comporter une forte attirance mais peu de confiance, ou une bonne compréhension sans réelle compatibilité.
+
+Les quatre relations progressent pendant la route commune. À un moment défini du récit, le joueur choisit un prétendant et s'engage dans sa route. Ce choix est permanent pour la partie en cours. Les autres prétendants restent présents dans l'histoire et conservent leurs propres motivations, conflits et rôles dans l'intrigue ; seule la romance se concentre sur le personnage choisi.
+
+Le carnet présente l'évolution des jauges à la fin de chaque chapitre.
+
+### Importance différente selon le prétendant
+
+Les quatre dimensions n'ont pas la même importance narrative pour chacun :
+
+| Prétendant | Dimension particulièrement importante |
+|---|---|
+| Cassian | Compatibilité |
+| Adrien | Compréhension |
+| Darius | Attirance |
+| Zaydan | Confiance |
+
+Les pondérations numériques précises restent à définir. Elles ne doivent pas être considérées comme fixées par ce tableau.
+
+## 3. Indice relationnel et fins
+
+Un indice relationnel global pourra être calculé à partir des quatre jauges, avec une pondération propre à chaque prétendant. La formule exacte reste à définir.
+
+Principes validés pour les conditions de fin :
+
+- **Happy Ending :** l'indice relationnel doit atteindre au moins environ 80/100, auquel s'ajoutent les conditions narratives propres à la route.
+- **Bittersweet Ending :** un niveau autour de 65/100 constitue un repère, mais les choix et les circonstances narratives comptent également. Les conditions ne doivent pas être inutilement punitives ou exiger une partie quasi parfaite.
+- **Bad Ending :** il doit généralement résulter d'une accumulation de mauvais choix ou de décisions narratives déterminantes, plutôt que d'une seule jauge trop basse.
+- **Fin non romantique :** son existence est retenue comme possibilité ; ses conditions restent à définir.
+
+Un score relationnel élevé ne garantit pas à lui seul une Happy Ending. Certaines décisions narratives peuvent fermer une possibilité ou rendre une issue impossible.
+
+## 4. Jauge Objectif
+
+Chaque prétendant dispose également d'une jauge **Objectif**, distincte des quatre jauges relationnelles. Elle mesure l'avancement de la quête de la protagoniste et des objectifs personnels du prétendant, ainsi que la convergence de leurs démarches.
+
+Elle progresse grâce aux découvertes, aux preuves, aux alliances, aux décisions d'enquête et aux étapes importantes de l'intrigue. Les choix romantiques seuls ne doivent pas la faire progresser.
+
+La jauge est visible dans le carnet, accompagnée d'un bref récapitulatif des avancées récentes. Elle ne doit pas révéler des objectifs ou des informations que la protagoniste n'a pas encore découverts.
+
+### Portée de la jauge
+
+La jauge peut atteindre 100 dans chaque route lorsque les objectifs propres à cette route sont accomplis. Cela ne signifie pas que l'ensemble du mystère du Serment des Cendres est résolu : chaque route ne révèle qu'une partie de la vérité. La résolution globale demeure liée à la True Ending.
+
+### Nature des objectifs
+
+Les objectifs sont répartis en trois catégories :
+
+- **Principaux :** indispensables à la progression essentielle de la route et conçus pour ne pas être manqués injustement.
+- **Secondaires :** facultatifs ; ils peuvent apporter des informations, des scènes ou des avantages supplémentaires.
+- **Cruciaux :** certaines décisions peuvent les rendre accessibles ou les verrouiller, avec des conséquences narratives assumées.
+
+Le système ne doit pas punir le joueur pour avoir manqué un objet caché ou un détail facultatif sans signal clair.
+
+## 5. Profil de personnalité de la protagoniste
+
+Le carnet comprend un graphique de personnalité, conçu comme un outil informatif. Il reflète les tendances exprimées par les choix de personnalité du joueur au fil des chapitres.
+
+Les cinq axes retenus sont :
+
+| Axe | Pôle 1 | Pôle 2 |
+|---|---|---|
+| Tempérament | Réservée | Expressive |
+| Décision | Prudente | Audacieuse |
+| Raisonnement | Rationnelle | Intuitive |
+| Rapport aux autres | Conciliatrice | Confrontante |
+| Vision du monde | Idéaliste | Pragmatique |
+
+Le graphique peut prendre la forme d'un radar et évoluer au fil de la partie.
+
+### Règles du profil
+
+- Les réponses qui alimentent ce graphique ne modifient aucune jauge relationnelle ou d'objectif.
+- Elles ne modifient pas les dialogues, les événements ni les fins.
+- Il n'existe pas de profil idéal ou de combinaison optimale.
+- Le graphique ne constitue pas une mécanique cachée de compatibilité avec les prétendants.
+- Son rôle est de donner au joueur une lecture visuelle de la personnalité qu'il a exprimée à travers ses réponses.
+
+La personnalité fondamentale et le passé de la protagoniste restent définis. Le graphique ne remplace pas son identité narrative : il reflète les nuances que le joueur choisit de mettre en avant dans son interprétation.
+
+## 6. Paramètres restant à définir
+
+Les principes suivants sont validés, mais leur implémentation détaillée reste ouverte :
+
+- les pondérations exactes des quatre jauges dans l'indice relationnel de chaque prétendant ;
+- la formule de calcul de l'indice relationnel ;
+- les seuils précis et les conditions narratives de chaque fin ;
+- les seuils de la jauge Objectif ;
+- les conditions de verrouillage du choix de route ;
+- les conditions de la fin non romantique ;
+- la fréquence et l'ampleur des variations chiffrées.
+
+Aucune valeur numérique supplémentaire ne doit être considérée comme canonique avant validation.
