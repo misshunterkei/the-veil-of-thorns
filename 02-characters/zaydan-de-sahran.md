@@ -131,3 +131,14 @@ Cette fin affirme que Zaydan peut choisir sa place dans le monde sans renier ses
 
 L'Ordre n'a pas besoin d'être entièrement détruit dans cette Happy Ending. La route de Zaydan peut révéler et affaiblir une partie de son influence sur Sahran, notamment celle qui repose sur le secret du pacte et sur les contraintes imposées à la dynastie. L'organisation peut subsister ailleurs sur le continent, mais sa capacité à dicter la conduite de Sahran est réduite.
 
+## Direction de la Bittersweet Ending — Le Prix de l'héritage
+
+Dans cette fin, la sœur de Zaydan demeure reine de Sahran et n'a toujours pas d'enfant. Zaydan reste donc l'héritier présomptif et ne peut pas se soustraire durablement à ses obligations dynastiques.
+
+Il doit retourner à Sahran. Ce retour ne signifie pas qu'il renonce à la protagoniste ni qu'il accepte que son héritage définisse toute son existence : sa présence auprès de sa sœur et les responsabilités liées à la succession deviennent simplement nécessaires.
+
+La séparation est entretenue par une correspondance régulière. Leurs lettres sont affectueuses, parfois taquines, et leur permettent de partager nouvelles, découvertes et confidences. Zaydan peut inviter la protagoniste à venir à Sahran, même s'ils ignorent quand ils pourront réellement se retrouver.
+
+**Le sacrifice :** Zaydan renonce à la vie itinérante qu'ils avaient imaginée ensemble, du moins pour un temps. Contrairement à Darius, il ne lui demande pas de ne pas l'attendre : il entretient activement leur relation malgré la distance.
+
+Cette fin reste douce-amère, mais leur avenir commun demeure une possibilité concrète.
