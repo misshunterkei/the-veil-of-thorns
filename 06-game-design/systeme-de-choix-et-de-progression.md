@@ -35,7 +35,7 @@ Chaque prétendant possède quatre jauges relationnelles indépendantes, visible
 
 Les jauges sont distinctes : une relation peut comporter une forte attirance mais peu de confiance, ou une bonne compréhension sans réelle compatibilité.
 
-Les quatre relations progressent pendant la route commune. À un moment défini du récit, le joueur choisit un prétendant et s'engage dans sa route. Ce choix est permanent pour la partie en cours. Les autres prétendants restent présents dans l'histoire et conservent leurs propres motivations, conflits et rôles dans l'intrigue ; seule la romance se concentre sur le personnage choisi.
+Les quatre relations progressent pendant la route commune. À la fin de la route commune, le joueur choisit un prétendant et s'engage dans sa route. Ce choix est permanent pour la partie en cours. Les autres prétendants restent présents dans l'histoire et conservent leurs propres motivations, conflits et rôles dans l'intrigue ; ils poursuivent leurs objectifs indépendamment de la romance. Seule la progression romantique se concentre sur le personnage choisi. Une fin non romantique est également possible si le joueur décide de poursuivre l'enquête sans choisir de prétendant.
 
 Le carnet présente l'évolution des jauges à la fin de chaque chapitre.
 
@@ -150,14 +150,36 @@ Le graphique peut prendre la forme d'un radar et évoluer au fil de la partie.
 
 La personnalité fondamentale et le passé de la protagoniste restent définis. Le graphique ne remplace pas son identité narrative : il reflète les nuances que le joueur choisit de mettre en avant dans son interprétation.
 
-## 6. Paramètres restant à définir
+## 6. Choix du prétendant et accès aux routes
+
+Le choix du prétendant intervient à la fin de la route commune, au cours d'un événement ou d'un tournant narratif qui donne à la protagoniste une raison crédible de poursuivre son enquête avec l'un des quatre personnages. La cohérence de ce lien doit être construite par l'écriture : le choix ne doit jamais sembler artificiel ou simplement imposé par le système.
+
+### Conditions d'accès
+
+L'accès à chaque route repose sur des conditions narratives légères, et non sur un score relationnel élevé :
+
+- Le prétendant doit avoir bénéficié d'au moins une scène essentielle dans la route commune, établissant un lien et une raison crédible de poursuivre l'aventure ensemble.
+- Le joueur ne doit pas avoir pris une décision majeure qui ferme explicitement la possibilité de poursuivre cette relation.
+- Aucune jauge relationnelle minimale élevée n'est exigée. Une relation peu développée peut tout de même être choisie ; son état initial et les premières scènes de la route en tiendront compte.
+
+Les conditions exactes et les scènes d'accroche seront définies pour chaque prétendant lors de l'écriture. Elles n'ont pas besoin d'être identiques, mais doivent rester accessibles sans optimisation particulière des jauges. Une réponse maladroite ou un manque de points ne suffit pas, à lui seul, à verrouiller une route.
+
+### Conséquences du choix
+
+- Le choix est définitif pour la partie en cours. Pour explorer une autre romance, le joueur devra commencer une nouvelle partie.
+- Les autres prétendants ne disparaissent pas et ne sont pas mis en pause dans l'intrigue : ils continuent à poursuivre leurs objectifs, prennent leurs propres décisions et peuvent intervenir dans les événements.
+- En revanche, la progression romantique avec les prétendants non choisis cesse après le verrouillage de la route.
+- Le carnet présente les jauges des quatre prétendants avant le choix, sans recommander de partenaire ni désigner une option optimale.
+- Le joueur peut choisir de ne s'engager dans aucune romance et poursuivre l'enquête par une voie non romantique. Cette possibilité doit être une voie narrative à part entière, et non une sanction pour des jauges insuffisantes.
+
+## 7. Paramètres restant à définir
 
 Les principes suivants sont validés, mais leur implémentation détaillée reste ouverte :
 
 - les seuils précis et les conditions narratives de chaque fin ;
 - les seuils de la jauge Objectif ;
-- les conditions de verrouillage du choix de route ;
-- les conditions de la fin non romantique ;
+- les scènes essentielles et les éventuelles décisions majeures qui peuvent verrouiller chaque route ;
+- le contenu et les conditions de la voie non romantique ;
 - la fréquence et l'ampleur des variations chiffrées.
 
 Aucune valeur numérique supplémentaire ne doit être considérée comme canonique avant validation.
