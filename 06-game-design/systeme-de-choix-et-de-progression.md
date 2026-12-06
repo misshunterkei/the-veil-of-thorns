@@ -1,6 +1,6 @@
 # Système de choix et de progression
 
-**Statut :** principes validés ; paramètres chiffrés encore à définir.
+**Statut :** principes et pondérations relationnelles validés ; autres paramètres chiffrés encore à définir.
 
 Ce document rassemble les décisions validées concernant les choix, les relations, la progression des objectifs et le profil de personnalité de la protagoniste. Les valeurs et formules non encore approuvées sont explicitement signalées comme provisoires ou à définir.
 
@@ -43,18 +43,28 @@ Le carnet présente l'évolution des jauges à la fin de chaque chapitre.
 
 Les quatre dimensions n'ont pas la même importance narrative pour chacun :
 
-| Prétendant | Dimension particulièrement importante |
-|---|---|
-| Cassian | Compatibilité |
-| Adrien | Compréhension |
-| Darius | Attirance |
-| Zaydan | Confiance |
+| Jauge | Cassian | Adrien | Darius | Zaydan |
+|---|---:|---:|---:|---:|
+| Attirance (A) | 20 % | 20 % | 40 % | 20 % |
+| Confiance (T) | 25 % | 25 % | 20 % | 40 % |
+| Compatibilité (C) | 40 % | 20 % | 15 % | 20 % |
+| Compréhension (M) | 15 % | 35 % | 25 % | 20 % |
+| **Total** | **100 %** | **100 %** | **100 %** | **100 %** |
 
-Les pondérations numériques précises restent à définir. Elles ne doivent pas être considérées comme fixées par ce tableau.
+La dimension dominante reflète un besoin relationnel particulier, sans rendre les trois autres jauges secondaires ou inutiles.
 
 ## 3. Indice relationnel et fins
 
-Un indice relationnel global pourra être calculé à partir des quatre jauges, avec une pondération propre à chaque prétendant. La formule exacte reste à définir.
+Un indice relationnel global est calculé à partir des quatre jauges, avec une pondération propre à chaque prétendant. Chaque jauge est notée sur 100 ; l'indice correspond à la somme des quatre valeurs multipliées par leurs coefficients respectifs.
+
+Formules validées :
+
+- **Cassian :** indice = 0,20 × A + 0,25 × T + 0,40 × C + 0,15 × M
+- **Adrien :** indice = 0,20 × A + 0,25 × T + 0,20 × C + 0,35 × M
+- **Darius :** indice = 0,40 × A + 0,20 × T + 0,15 × C + 0,25 × M
+- **Zaydan :** indice = 0,20 × A + 0,40 × T + 0,20 × C + 0,20 × M
+
+Une jauge élevée ne compense pas automatiquement une autre jauge extrêmement basse : certaines conditions narratives ou exigences minimales propres à une relation peuvent rester déterminantes. L'indice mesure la qualité globale du lien, mais ne remplace pas les variables et décisions narratives.
 
 Principes validés pour les conditions de fin :
 
@@ -117,8 +127,6 @@ La personnalité fondamentale et le passé de la protagoniste restent définis. 
 
 Les principes suivants sont validés, mais leur implémentation détaillée reste ouverte :
 
-- les pondérations exactes des quatre jauges dans l'indice relationnel de chaque prétendant ;
-- la formule de calcul de l'indice relationnel ;
 - les seuils précis et les conditions narratives de chaque fin ;
 - les seuils de la jauge Objectif ;
 - les conditions de verrouillage du choix de route ;
