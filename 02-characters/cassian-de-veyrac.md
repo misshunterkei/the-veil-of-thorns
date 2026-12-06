@@ -131,7 +131,15 @@ Ces conclusions sont des directions narratives à détailler ultérieurement.
 - **True Ending — Le Prix du Serment :** il découvre l'histoire de sa dynastie et accepte de remettre en question les fondements de son pouvoir. Il sacrifie une partie de son héritage pour permettre un véritable changement.
 - **Bad Ending — Une Couronne sans Royaume :** il choisit de préserver son pouvoir à tout prix. Sa peur de perdre le contrôle détruit ses relations et précipite Caldérane dans une crise.
 
-Une fin douce-amère reste à envisager.
+### Bittersweet Ending — Le Poids du royaume
+
+Cassian parvient à empêcher une crise politique majeure et à préserver la stabilité de Caldérane. Il comprend toutefois que certaines vérités sur la dynastie et le Serment des Cendres ne peuvent pas être révélées sans risquer de provoquer une guerre entre les cinq royaumes.
+
+Il choisit de garder une partie du secret. La protagoniste connaît désormais la vérité, mais ne peut pas la rendre publique. Cassian devient roi et lui propose de rester à ses côtés. Elle accepte, tout en sachant qu'il a renoncé à une partie de l'idéal de transparence qu'ils partageaient.
+
+**Le sacrifice :** Cassian préserve son royaume, mais reproduit partiellement les méthodes de son père. Leur amour survit, au prix d'un compromis moral qui pèsera sur leur avenir.
+
+
 
 ## Place parmi les intérêts amoureux
 
