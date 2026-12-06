@@ -109,7 +109,7 @@ Les quatre routes actuellement envisagées :
 - **Cassian de Veyrac :** pouvoir, devoir et politique de la Couronne.
 - **Adrien Sombreval :** connaissance, magie et secrets liés au passé d'Isolde.
 - **Darius Veyne :** guerre, loyauté et conséquences des événements aux frontières.
-- **Lucien de Sahran :** diplomatie étrangère, liberté et pactes anciens.
+- **Zaydan de Sahran :** diplomatie étrangère, indépendance et héritage du pacte ancien.
 
 Règle de construction : la protagoniste ne doit pas être introduite uniquement par l'intermédiaire de Cassian. Chaque prétendant doit avoir son propre motif de s'intéresser à elle, son propre contexte de rencontre et une dynamique relationnelle qui existe indépendamment de la route de Cassian.
 
