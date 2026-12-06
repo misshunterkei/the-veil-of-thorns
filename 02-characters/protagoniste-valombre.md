@@ -17,13 +17,15 @@ Le joueur personnalise uniquement son prénom et son apparence. Son nom de famil
 ## Histoire familiale
 
 ### Lady Isolde Valombre — sa mère
-Exécutée dix ans avant le début de l'histoire après avoir été accusée de pratiquer une magie interdite. Cultivée et passionnée par les textes anciens, elle se serait intéressée aux origines de la magie et aurait découvert une vérité concernant le Serment des Cendres. Les raisons exactes de sa condamnation restent à établir.
+Exécutée dix ans avant le début de l'histoire après avoir été accusée de pratiquer une magie interdite. Cultivée et passionnée par les textes anciens, elle s'intéressait aux origines de la magie et avait découvert des éléments concernant le Serment des Cendres. Elle avait également remarqué, lorsque sa fille était enfant, des manifestations inhabituelles qui lui faisaient soupçonner une sensibilité particulière au Voile. Elle n'en avait toutefois pas la certitude et avait choisi de ne pas soumettre sa fille à des expériences ou examens magiques, afin de la protéger. Les raisons exactes de sa condamnation restent à établir.
 
 ### Lord Alaric Valombre — son père
-Disparu après avoir été accusé de conspiration contre la Couronne. Réservé et protecteur, il aurait pris des précautions pour protéger sa fille avant sa disparition. Son sort demeure inconnu.
+Disparu volontairement après l'exécution de son épouse et après avoir été accusé de conspiration contre la Couronne. Il connaissait l'existence de documents anciens transmis au sein de la famille et avait compris que les recherches d'Isolde touchaient à des secrets dangereux. Après sa mort, il aurait estimé que rester auprès de sa fille risquait de l'exposer davantage. Il a organisé sa disparition afin de mettre à l'abri des informations encore en sa possession et de poursuivre ses propres recherches sur l'histoire des Valombre et leur lien avec le Serment des Cendres. Il est toujours vivant au début du jeu, mais sa localisation est inconnue. Il ne détient qu'une partie des réponses.
+
+Sa disparition n'est pas présentée comme un sacrifice que sa fille devrait nécessairement comprendre ou pardonner. De son point de vue, Alaric l'a abandonnée après la mort de sa mère, la laissant grandir loin de lui pendant dix ans. Si leurs chemins se recroisent, sa première réaction sera davantage la colère et le ressentiment que le soulagement. Elle pourra le considérer comme un lâche qui a fui au lieu de rester et de se battre pour elle. Les raisons d'Alaric n'effacent pas les conséquences de son absence ; leur relation et ses éventuelles évolutions seront développées ultérieurement.
 
 ### Enfance
-La protagoniste avait seize ans lors de l'exécution de sa mère. Après la disparition de son père, elle a été confiée à des membres éloignés de sa famille et a vécu loin de Valdoren, avec une connaissance fragmentaire des événements.
+La protagoniste avait seize ans lors de l'exécution de sa mère. Après la disparition de son père, elle a été confiée à des membres éloignés de sa famille et a vécu loin de Valdoren, avec une connaissance fragmentaire des événements. Isolde avait remarqué certains signes inhabituels chez sa fille, mais avait gardé ses soupçons pour elle. La protagoniste n'en conserve pas de souvenir conscient et ne comprend pas initialement leur éventuelle signification.
 
 La Maison Valombre n'a pas été entièrement rayée de la noblesse, mais sa disgrâce a entraîné la confiscation partielle de ses terres et l'éloignement de plusieurs anciens alliés.
 
