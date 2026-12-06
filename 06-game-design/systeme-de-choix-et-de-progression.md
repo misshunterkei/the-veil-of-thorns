@@ -75,6 +75,33 @@ Principes validés pour les conditions de fin :
 
 Un score relationnel élevé ne garantit pas à lui seul une Happy Ending. Certaines décisions narratives peuvent fermer une possibilité ou rendre une issue impossible.
 
+### Variations des jauges
+
+Les variations relationnelles suivent un barème gradué selon l'importance du choix :
+
+| Importance du choix | Variation indicative |
+|---|---:|
+| Mineur | ±1 à 2 points |
+| Significatif | ±3 à 5 points |
+| Majeur | ±6 à 8 points |
+| Décisif | ±9 à 12 points |
+
+Le barème est validé. La valeur exacte dépendra du contexte et de l'importance réelle de la décision dans la scène.
+
+Un même choix peut faire progresser une jauge et en faire diminuer une autre. Les relations ne se résument donc pas à une accumulation de points positifs : une décision peut renforcer l'attirance tout en fragilisant la confiance, ou améliorer la compréhension tout en révélant une incompatibilité.
+
+Règles de progression :
+
+- Toutes les réponses ne modifient pas les jauges ; les variations sont réservées aux choix qui ont un véritable poids relationnel.
+- Les gains et pertes peuvent toucher plusieurs jauges au même moment.
+- Une réponse romantique ou flatteuse ne donne pas automatiquement des points.
+- Les comportements répétés ne rapportent pas systématiquement des points.
+- Certaines conséquences peuvent être différées et se manifester dans un chapitre ultérieur.
+- Les jauges restent comprises entre 0 et 100.
+- Les jauges acquises pendant la route commune ne sont pas réinitialisées au début de la route individuelle.
+
+La progression doit rester mesurée et s'étaler sur l'ensemble du récit. Les valeurs précises attribuées aux choix seront définies lors de l'écriture des chapitres, plutôt que fixées par un quota uniforme par chapitre.
+
 ## 4. Jauge Objectif
 
 Chaque prétendant dispose également d'une jauge **Objectif**, distincte des quatre jauges relationnelles. Elle mesure l'avancement de la quête de la protagoniste et des objectifs personnels du prétendant, ainsi que la convergence de leurs démarches.
