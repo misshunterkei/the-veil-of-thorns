@@ -114,3 +114,20 @@ Sa route explore la dimension ancienne du Serment des Cendres, le pacte dynastiq
 - Motivations précises de son déplacement à Valdoren.
 - Contenu de la découverte d'Isolde qui le concerne.
 - Déroulement de sa route et ses fins.
+
+## Direction de la Happy Ending — Un héritage librement choisi
+
+La conclusion heureuse de sa route ne consiste pas à faire de Zaydan le roi de Sahran. Sa sœur conserve le trône et demeure souveraine.
+
+Elle pourrait, à terme, avoir un enfant qui deviendrait l'héritier principal de la couronne. Zaydan ne serait alors plus destiné à porter seul l'avenir dynastique du royaume. Cette évolution ne doit toutefois pas réduire sa sœur à un simple moyen de le libérer : elle conserve son autorité, ses ambitions et sa propre trajectoire.
+
+Zaydan reste profondément attaché à Sahran. Il continue de défendre les intérêts de son pays et peut encore le représenter lorsque cela est nécessaire, mais il bénéficie d'une liberté de mouvement bien plus grande. Il n'est plus constamment retenu par les obligations de la cour ni prisonnier du secret entourant son héritage.
+
+La protagoniste et lui peuvent ainsi voyager à travers Avarenne. Leur avenir prend la forme d'une vie de déplacements, de découvertes et de missions ponctuelles, sans qu'ils aient à renoncer à leurs liens avec Sahran.
+
+Cette fin affirme que Zaydan peut choisir sa place dans le monde sans renier ses origines. Son bonheur ne dépend ni de l'accession au trône ni de l'abandon de sa patrie.
+
+## Place de l'Ordre dans sa route
+
+L'Ordre n'a pas besoin d'être entièrement détruit dans cette Happy Ending. La route de Zaydan peut révéler et affaiblir une partie de son influence sur Sahran, notamment celle qui repose sur le secret du pacte et sur les contraintes imposées à la dynastie. L'organisation peut subsister ailleurs sur le continent, mais sa capacité à dicter la conduite de Sahran est réduite.
+
