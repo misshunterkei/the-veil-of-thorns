@@ -197,3 +197,11 @@ Son arc ne consiste pas à abandonner toute ambition par amour. Il doit apprendr
 - Adrien avait rencontré Isolde cinq ans auparavant, à l'âge de 20 ans.
 
 Ces repères remplacent toute ancienne mention indiquant qu'Isolde aurait été exécutée lorsque la protagoniste avait 10 ans.
+
+## Orientations de fin envisagées
+
+- **Happy Ending — Au-delà du savoir :** Adrien assume sa responsabilité dans la condamnation d'Isolde et poursuit ses recherches dans un cadre plus éthique. Il conserve son ambition, mais apprend à ne plus sacrifier les autres à sa quête.
+- **Bittersweet Ending — Les Limites du savoir :** Adrien et la protagoniste découvrent une vérité essentielle sur le Voile, mais leurs recherches ont durablement altéré sa perception magique. Il conserve son intelligence, ses connaissances et sa carrière, mais perd une part de ce qui définissait son identité de chercheur. Il doit apprendre à accepter que certaines choses lui resteront désormais inaccessibles. La protagoniste reste auprès de lui et leur relation se reconstruit autour de cette nouvelle réalité.
+- **Bad Ending — L'Ultime expérience :** son obsession l'emporte. Il utilise les capacités ou l'accès au Voile de la protagoniste pour poursuivre ses recherches interdites, au risque de provoquer une catastrophe et de la perdre.
+
+**Le sacrifice de la Bittersweet Ending :** Adrien perd une part de ses capacités et de son identité professionnelle, sans renoncer à toute ambition ni perdre nécessairement leur relation.
