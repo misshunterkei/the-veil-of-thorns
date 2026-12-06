@@ -136,3 +136,11 @@ Après la découverte de son contrat, la confiance est profondément compromise.
 - Identité du commanditaire et raisons précises du contrat.
 - Circonstances exactes de la tentative d'assassinat et du revirement.
 - Déroulement détaillé de sa route et ses fins.
+
+## Orientations de fin envisagées
+
+- **Happy Ending — Une loyauté choisie :** Darius abandonne le contrat, aide la protagoniste à mettre au jour les réseaux de l'Ordre et affronte les conséquences de la trahison militaire. Il conserve son indépendance, mais choisit de construire une relation durable.
+- **Bittersweet Ending — Au bout du chemin :** Darius renonce au contrat et aide la protagoniste à échapper aux menaces qui pèsent sur elle. L'Ordre n'a pas totalement disparu et rester auprès d'elle l'exposerait à de nouveaux dangers. Il décide donc de s'éloigner à contrecœur. Il lui explique qu'il ne sait pas combien de temps cela prendra et qu'il ne peut pas lui demander de l'attendre. Il lui laisse toutefois une possibilité de retrouvailles lorsque les choses se seront calmées : s'ils le souhaitent encore tous les deux, leurs chemins pourront se rejoindre. La protagoniste reste libre de poursuivre sa vie.
+- **Bad Ending — Une dette de sang :** la culpabilité et la méfiance conduisent Darius à des décisions de plus en plus violentes. Il finit par perdre la protagoniste ou la condamner à un sort tragique, et survit seul aux conséquences de ses choix.
+
+**Le sacrifice de la Bittersweet Ending :** Darius renonce à la possibilité d'une vie commune, non par manque d'amour, mais parce qu'il ne peut pas lui promettre un avenir sûr. Il refuse de lui demander de l'attendre.
