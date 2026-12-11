@@ -67,7 +67,11 @@ if(creator){
  function refresh(){
   avatar.style.setProperty('--skin',getColor(palettes.skin,state.skin));
   avatar.style.setProperty('--hair',getColor(palettes.hair,state.hair));
-  const eye=eyes.find(x=>x[0]===state.eye);avatar.style.setProperty('--eye',eye?eye[1]:'#b99a62');
+  const eye=eyes.find(x=>x[0]===state.eye);
+  let eyeLeft=eye?eye[1]:'#b99a62',eyeRight=eyeLeft;
+  if(state.eye==='Hétérochromie bleu / vert'){eyeLeft='#647f9c';eyeRight='#31553c';}
+  if(state.eye==='Hétérochromie vert / marron'){eyeLeft='#31553c';eyeRight='#76513b';}
+  avatar.style.setProperty('--eye',eyeLeft);avatar.style.setProperty('--eye-left',eyeLeft);avatar.style.setProperty('--eye-right',eyeRight);
   avatar.dataset.texture=state.texture;avatar.dataset.length=state.length;avatar.dataset.style=state.style;
   document.getElementById('preview-summary').textContent='Teint '+state.skin.toLowerCase()+' · Yeux '+state.eye.toLowerCase()+' · Cheveux '+state.hair.toLowerCase();
   renderReview();
