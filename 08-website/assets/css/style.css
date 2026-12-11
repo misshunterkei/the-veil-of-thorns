@@ -277,3 +277,9 @@ nav a.active{opacity:1;color:#f0dfc5}
 .hero-preview .avatar #hair-back,.hero-preview .avatar #hair-front{transition:fill .2s ease}
 .hero-preview .avatar #face-layer path,.hero-preview .avatar #body-layer path,.hero-preview .avatar #neck-layer path,.hero-preview .avatar #ear-layer path{transition:fill .2s ease}
 @media(max-width:760px){.hero-preview .avatar{width:min(72%,300px);top:3%;max-height:430px}}
+
+/* Refined heroine model — proportional portrait, layered vector artwork */
+.hero-preview .avatar{width:min(88%,410px);height:auto;max-height:calc(100% - 150px);top:3%;left:50%;transform:translateX(-50%);overflow:visible;filter:drop-shadow(0 15px 20px rgba(0,0,0,.2))}
+.hero-preview .avatar #hair-back,.hero-preview .avatar #hair-front{transition:fill .2s ease}
+.hero-preview .avatar #face-layer path,.hero-preview .avatar #body-layer path,.hero-preview .avatar #neck-layer path,.hero-preview .avatar #ear-layer path{transition:fill .2s ease}
+@media(max-width:760px){.hero-preview .avatar{width:min(78%,350px);top:2%;max-height:calc(100% - 125px)}}
