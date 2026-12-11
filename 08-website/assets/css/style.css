@@ -174,3 +174,20 @@ nav a.active{opacity:1;color:#f0dfc5}
 .coming-soon p{color:#c7b59d;font-size:20px;line-height:1.6}
 .gallery-note{max-width:760px;margin:0 auto;text-align:center;color:#c7b59d;font-size:20px;line-height:1.6}
 @media(max-width:760px){.chapter-grid,.prose-grid{grid-template-columns:1fr}.page-hero{padding-top:75px}.chapter-card img{height:220px}}
+
+/* Créateur de personnage */
+.creator-section{max-width:1120px;margin:auto}.creator-intro{text-align:center;margin:0 auto 42px}.creator-intro h2{margin-bottom:10px}.creator-intro p:last-child{color:var(--muted);font-size:19px}
+.creator-panel{max-width:900px;margin:auto;border:1px solid var(--line);background:rgba(255,255,255,.018);padding:clamp(22px,4vw,42px)}
+.creator-panel fieldset{border:0;border-top:1px solid rgba(184,154,107,.25);padding:26px 0 30px;margin:0}
+.creator-panel legend{font:500 29px var(--serif);color:#f0dfc5;padding:0 14px 0 0}
+.swatch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:14px}
+.swatch-option,.choice-option{border:1px solid rgba(184,154,107,.28);background:rgba(255,255,255,.025);color:var(--champagne);padding:10px 8px;cursor:pointer;font:16px var(--body);min-height:76px;display:flex;align-items:center;justify-content:center;gap:9px;flex-direction:column}
+.swatch-option:hover,.choice-option:hover,.swatch-option[aria-pressed="true"],.choice-option[aria-pressed="true"]{border-color:var(--gold);background:rgba(184,154,107,.12)}
+.swatch-dot{width:27px;height:27px;border-radius:50%;border:1px solid rgba(255,255,255,.28);box-shadow:0 2px 7px rgba(0,0,0,.3)}
+.choice-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:10px}
+.choice-option{min-height:48px;flex-direction:row}
+.select-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.select-grid label{display:grid;gap:8px;color:var(--muted)}
+.select-grid select{width:100%;background:#2b1722;color:var(--champagne);border:1px solid var(--line);padding:12px;font:17px var(--body)}
+.creator-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:12px}.creator-actions p{flex-basis:100%;margin:0;color:var(--muted);font-size:16px}
+@media(max-width:650px){.select-grid{grid-template-columns:1fr}.swatch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.choice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.creator-panel{padding:18px}}
