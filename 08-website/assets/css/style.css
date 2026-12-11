@@ -283,3 +283,23 @@ nav a.active{opacity:1;color:#f0dfc5}
 .hero-preview .avatar #hair-back,.hero-preview .avatar #hair-front{transition:fill .2s ease}
 .hero-preview .avatar #face-layer path,.hero-preview .avatar #body-layer path,.hero-preview .avatar #neck-layer path,.hero-preview .avatar #ear-layer path{transition:fill .2s ease}
 @media(max-width:760px){.hero-preview .avatar{width:min(78%,350px);top:2%;max-height:calc(100% - 125px)}}
+
+
+/* Portrait bust — modular layers */
+.hero-preview .avatar{width:min(92%,500px);height:auto;max-height:calc(100% - 135px);top:1.5%;overflow:visible}
+.hero-preview .avatar .hair-long,.hero-preview .avatar .hair-medium,.hero-preview .avatar .hair-short{display:none}
+.hero-preview .avatar[data-length="longs"] .hair-long{display:block}
+.hero-preview .avatar[data-length="mi-longs"] .hair-medium{display:block}
+.hero-preview .avatar[data-length="courts"] .hair-short{display:block}
+.hero-preview .avatar #hair-back,.hero-preview .avatar #hair-front{transition:fill .2s ease}
+.hero-preview .avatar #face,.hero-preview .avatar #neck,.hero-preview .avatar #ear-left,.hero-preview .avatar #ear-right,.hero-preview .avatar #torso{transition:fill .2s ease}
+.hero-preview .avatar #hair-front{transform-origin:300px 90px;transition:transform .25s ease}
+.hero-preview .avatar[data-texture="ondulés"] #hair-back{filter:drop-shadow(-5px 0 0 var(--hair))}
+.hero-preview .avatar[data-texture="bouclés"] #hair-back{filter:drop-shadow(-7px 0 0 var(--hair)) drop-shadow(7px 0 0 var(--hair))}
+.hero-preview .avatar[data-style="Raie sur le côté"] #hair-front{transform:translateX(10px) rotate(-2deg)}
+.hero-preview .avatar[data-style="Demi-attachés"] #hair-front{transform:translateY(-8px) scale(.96)}
+.hero-preview .avatar[data-style="Queue-de-cheval"] #hair-back{filter:drop-shadow(25px 28px 0 var(--hair))}
+.hero-preview .avatar[data-style="Tresse latérale"] #hair-back{filter:drop-shadow(17px 36px 0 var(--hair))}
+.hero-preview .avatar[data-style="Chignon bas"] #hair-back{filter:drop-shadow(0 22px 0 var(--hair))}
+.hero-preview .avatar[data-style="Chignon haut flou"] #hair-front{transform:translateY(-13px) scale(1.02)}
+@media(max-width:760px){.hero-preview .avatar{width:min(94%,440px);top:1%;max-height:calc(100% - 125px)}}
