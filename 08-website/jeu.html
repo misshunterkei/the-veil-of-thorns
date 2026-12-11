@@ -1,23 +1,45 @@
 <!doctype html>
 <html lang="fr">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Personnage — The Veil of Thorns</title><meta name="description" content="Personnalisation de l'apparence de la protagoniste."><link rel="stylesheet" href="assets/css/style.css"></head>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Création de l’héroïne — The Veil of Thorns</title>
+<meta name="description" content="Personnalisez l’apparence de votre protagoniste dans The Veil of Thorns.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
 <body>
 <header class="site-header"><a class="brand" href="index.html">The Veil <span>of</span> Thorns</a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Navigation principale"><a href="index.html">Accueil</a><a class="active" href="jeu.html">Jeu</a><a href="univers.html">Univers</a><a href="galerie.html">Galerie</a></nav></header>
-<main class="page-main">
-<section class="page-hero"><p class="eyebrow">Création du personnage</p><h1>Votre héroïne</h1><p>Personnalisez son apparence. Son histoire, sa personnalité et ses réactions restent celles de la protagoniste.</p></section>
-<section class="section creator-section">
-<div class="creator-intro"><p class="eyebrow">Personnalisation</p><h2>Apparence</h2><p>Vous pouvez enregistrer vos choix sur cet appareil à tout moment.</p></div>
-<div class="creator-panel">
-<fieldset><legend>Teint</legend><div id="skin-options" class="swatch-grid"></div></fieldset>
-<fieldset><legend>Yeux</legend><div id="eye-options" class="choice-grid"></div></fieldset>
-<fieldset><legend>Cheveux</legend><div id="hair-options" class="swatch-grid"></div></fieldset>
-<fieldset><legend>Coiffure</legend><div class="select-grid">
-<label>Texture<select id="hair-texture"><option value="lisses">Lisses</option><option value="ondulés">Ondulés</option><option value="bouclés">Bouclés</option></select></label>
-<label>Longueur<select id="hair-length"><option value="courts">Courts</option><option value="mi-longs">Mi-longs</option><option value="longs">Longs</option></select></label>
-<label>Attache / style<select id="hair-style"></select></label>
-</div></fieldset>
-<div class="creator-actions"><button class="button primary" id="save-appearance" type="button">Enregistrer l’apparence</button><button class="button" id="reset-appearance" type="button">Réinitialiser</button><p id="save-status" role="status" aria-live="polite">Aucune apparence enregistrée.</p></div>
-</div>
-</section></main>
+<main class="page-main creator-page">
+  <header class="creator-heading"><p class="eyebrow">Création du personnage</p><h1>Votre héroïne</h1><p>Personnalisez son apparence. Son histoire, sa personnalité et ses réactions restent inchangées.</p></header>
+  <div class="creator-workspace">
+    <aside class="hero-preview" aria-label="Aperçu stylisé du personnage">
+      <div class="preview-glow"></div><div class="avatar" id="avatar" data-texture="lisses" data-length="longs" data-style="Détachés">
+        <div class="avatar-hair"></div><div class="avatar-neck"></div><div class="avatar-face"><span class="avatar-brow left"></span><span class="avatar-brow right"></span><span class="avatar-eye left"></span><span class="avatar-eye right"></span><span class="avatar-nose"></span><span class="avatar-mouth"></span></div><div class="avatar-body"></div>
+      </div>
+      <div class="preview-caption"><span class="eyebrow">Aperçu</span><h2>Votre protagoniste</h2><p id="preview-summary">Teint porcelaine · Yeux noisette clair · Cheveux platine</p><small>Silhouette de prévisualisation — illustration détaillée à venir.</small></div>
+    </aside>
+    <section class="creator-controls" aria-label="Options de personnalisation">
+      <div class="creator-tabs" role="tablist" aria-label="Étapes de personnalisation">
+        <button class="creator-tab active" role="tab" aria-selected="true" data-tab="appearance">Apparence</button>
+        <button class="creator-tab" role="tab" aria-selected="false" data-tab="hair">Coiffure</button>
+        <button class="creator-tab" role="tab" aria-selected="false" data-tab="review">Aperçu &amp; validation</button>
+      </div>
+      <div class="creator-step active" id="step-appearance" role="tabpanel">
+        <fieldset><legend>Teint <span>12 nuances</span></legend><div id="skin-options" class="swatch-grid"></div></fieldset>
+        <fieldset><legend>Yeux <span>15 nuances</span></legend><div id="eye-options" class="eye-grid"></div></fieldset>
+        <fieldset><legend>Couleur des cheveux <span>16 nuances</span></legend><div id="hair-options" class="swatch-grid hair-swatches"></div></fieldset>
+      </div>
+      <div class="creator-step" id="step-hair" role="tabpanel" hidden>
+        <fieldset><legend>Texture</legend><div id="texture-options" class="pill-grid"></div></fieldset>
+        <fieldset><legend>Longueur</legend><div id="length-options" class="pill-grid"></div></fieldset>
+        <fieldset><legend>Coiffure</legend><div id="style-options" class="style-grid"></div><p class="field-note">Les coiffures proposées varient selon la texture sélectionnée.</p></fieldset>
+      </div>
+      <div class="creator-step" id="step-review" role="tabpanel" hidden>
+        <h2 class="review-title">Récapitulatif de votre héroïne</h2><dl id="review-list" class="review-list"></dl>
+        <p class="field-note">Vos choix sont enregistrés uniquement sur cet appareil. Ils ne sont pas associés à un compte.</p>
+      </div>
+      <div class="creator-footer"><button class="button" id="reset-appearance" type="button">Réinitialiser</button><div class="creator-footer-right"><span id="save-status" role="status" aria-live="polite">Modifications non enregistrées</span><button class="button primary" id="save-appearance" type="button">Enregistrer l’apparence</button></div></div>
+    </section>
+  </div>
+</main>
 <footer class="footer"><span class="brand">The Veil <span>of</span> Thorns</span><span>Projet indépendant · En développement</span><span>© 2026 The Veil of Thorns</span></footer>
 <script src="assets/js/main.js"></script></body></html>
