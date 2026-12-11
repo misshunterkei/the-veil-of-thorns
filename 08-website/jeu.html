@@ -12,9 +12,38 @@
   <header class="creator-heading"><p class="eyebrow">Création du personnage</p><h1>Votre héroïne</h1><p>Personnalisez son apparence. Son histoire, sa personnalité et ses réactions restent inchangées.</p></header>
   <div class="creator-workspace">
     <aside class="hero-preview" aria-label="Aperçu stylisé du personnage">
-      <div class="preview-glow"></div><div class="avatar" id="avatar" data-texture="lisses" data-length="longs" data-style="Détachés">
-        <div class="avatar-hair"></div><div class="avatar-neck"></div><div class="avatar-face"><span class="avatar-brow left"></span><span class="avatar-brow right"></span><span class="avatar-eye left"></span><span class="avatar-eye right"></span><span class="avatar-nose"></span><span class="avatar-mouth"></span></div><div class="avatar-body"></div>
-      </div>
+      <div class="preview-glow"></div><svg class="avatar" id="avatar" data-texture="lisses" data-length="longs" data-style="Détachés" viewBox="0 0 400 650" role="img" aria-label="Modèle vectoriel personnalisable de l’héroïne">
+        <defs>
+          <linearGradient id="skinShade" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#351c20" stop-opacity=".22"/></linearGradient>
+          <linearGradient id="cloth" x1="0" x2="1"><stop stop-color="#d8c6b0"/><stop offset=".5" stop-color="#f0e2d0"/><stop offset="1" stop-color="#bca58f"/></linearGradient>
+        </defs>
+        <g id="hair-back" fill="var(--hair)">
+          <path d="M92 205 Q76 70 200 47 Q325 65 309 210 L326 515 Q300 548 274 514 L264 244 L136 244 L126 514 Q99 548 74 515Z"/>
+        </g>
+        <g id="body-layer">
+          <path d="M159 350 L159 414 Q112 421 76 454 Q43 486 35 650 L365 650 Q357 486 324 454 Q288 421 241 414 L241 350Z" fill="var(--skin)"/>
+          <path d="M159 390 Q200 421 241 390 L241 430 Q200 450 159 430Z" fill="var(--skin)" opacity=".8"/>
+          <path d="M76 454 Q125 426 159 430 L200 492 L241 430 Q275 426 324 454 L354 650 L46 650Z" fill="url(#cloth)"/>
+          <path d="M159 430 L200 492 L241 430 M200 492 L200 650" fill="none" stroke="#755b51" stroke-opacity=".38" stroke-width="3"/>
+        </g>
+        <g id="neck-layer"><path d="M164 318 L164 390 Q200 414 236 390 L236 318Z" fill="var(--skin)"/><path d="M164 354 Q200 380 236 354" fill="none" stroke="#6b443c" stroke-opacity=".22" stroke-width="4"/></g>
+        <g id="ear-layer" fill="var(--skin)" stroke="#4b302d" stroke-opacity=".5" stroke-width="3"><path d="M112 218 Q78 195 82 245 Q87 280 119 270Z"/><path d="M288 218 Q322 195 318 245 Q313 280 281 270Z"/></g>
+        <g id="face-layer">
+          <path d="M112 160 Q112 78 200 78 Q288 78 288 160 L279 252 Q270 326 200 348 Q130 326 121 252Z" fill="var(--skin)" stroke="#49312d" stroke-opacity=".65" stroke-width="3"/>
+          <path d="M112 160 Q112 78 200 78 Q288 78 288 160 Q270 122 242 117 Q200 103 158 119 Q132 127 112 160Z" fill="var(--hair)"/>
+          <path d="M119 177 Q148 154 176 174 Q149 192 119 177Z M224 174 Q252 154 281 177 Q251 192 224 174Z" fill="#fff4e8" stroke="#51352f" stroke-width="3"/>
+          <ellipse cx="151" cy="176" rx="11" ry="14" fill="var(--eye)"/><ellipse cx="249" cy="176" rx="11" ry="14" fill="var(--eye)"/>
+          <ellipse cx="151" cy="177" rx="5" ry="9" fill="#20191a"/><ellipse cx="249" cy="177" rx="5" ry="9" fill="#20191a"/>
+          <circle cx="147" cy="171" r="3" fill="#fff"/><circle cx="245" cy="171" r="3" fill="#fff"/>
+          <path d="M126 151 Q150 137 174 149 M226 149 Q250 137 274 151" fill="none" stroke="#49312d" stroke-width="7" stroke-linecap="round"/>
+          <path d="M200 181 Q189 220 198 228 Q205 233 213 226" fill="none" stroke="#855d50" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+          <path d="M174 270 Q200 280 226 270 Q201 297 174 270Z" fill="#a85f65" stroke="#6d4142" stroke-width="2"/>
+          <path d="M176 269 Q200 274 224 269" fill="none" stroke="#f0b0a7" stroke-width="2"/>
+          <path d="M128 220 Q144 234 161 226 M239 226 Q256 234 272 220" fill="none" stroke="#bd786e" stroke-opacity=".2" stroke-width="5"/>
+        </g>
+        <g id="hair-front" fill="var(--hair)"><path d="M112 164 Q99 79 174 62 Q255 43 291 127 Q269 105 247 104 Q220 104 200 127 Q175 99 151 113 Q130 124 112 164Z"/><path d="M112 151 Q97 235 123 310 Q95 290 90 240 Q84 184 112 151Z"/><path d="M288 151 Q303 235 277 310 Q305 290 310 240 Q316 184 288 151Z"/></g>
+        <path d="M112 160 Q112 78 200 78 Q288 78 288 160" fill="none" stroke="#3b2928" stroke-opacity=".5" stroke-width="3"/>
+      </svg>
       <div class="preview-caption"><span class="eyebrow">Aperçu</span><h2>Votre protagoniste</h2><p id="preview-summary">Teint porcelaine · Yeux noisette clair · Cheveux platine</p><small>Silhouette de prévisualisation — illustration détaillée à venir.</small></div>
     </aside>
     <section class="creator-controls" aria-label="Options de personnalisation">
