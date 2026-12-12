@@ -333,3 +333,12 @@ nav a.active{opacity:1;color:#f0dfc5}
 .hero-preview .avatar-illustrated{position:absolute;z-index:2;left:50%;top:1.5%;display:block;width:min(92%,500px);height:auto;max-height:calc(100% - 135px);object-fit:contain;transform:translateX(-50%);filter:drop-shadow(0 15px 20px rgba(0,0,0,.2))}
 .hero-preview .avatar-illustrated[hidden]{display:none}
 @media(max-width:760px){.hero-preview .avatar-illustrated{width:min(94%,450px);top:1%;max-height:calc(100% - 125px)}}
+
+
+/* Character creator: show the selected hair-length variant. */
+#layer-hair-back .hair-long,
+#layer-hair-back .hair-medium,
+#layer-hair-back .hair-short{display:none}
+.avatar[data-length="longs"] #layer-hair-back .hair-long{display:inline}
+.avatar[data-length="mi-longs"] #layer-hair-back .hair-medium{display:inline}
+.avatar[data-length="courts"] #layer-hair-back .hair-short{display:inline}
