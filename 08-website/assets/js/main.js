@@ -34,6 +34,12 @@ if(creator){
  const state={skin:'Porcelaine',eye:'Noisette clair',hair:'Platine',texture:'lisses',length:'longs',style:'Détachés'};
  const avatar=document.getElementById('avatar');
  const status=document.getElementById('save-status');
+ // Paper-doll rig: every visual part shares the same SVG coordinate system.
+ const layerNames=['hair-back','body','clothing','neck','ears','face','features','irises','hair-front'];
+ const layers=Object.fromEntries(layerNames.map(name=>[name,avatar.querySelector('[data-layer="'+name+'"]')]));
+ const missingLayers=layerNames.filter(name=>!layers[name]);
+ if(missingLayers.length) console.warn('Paper-doll layers missing:',missingLayers.join(', '));
+ avatar.dataset.rigReady=String(missingLayers.length===0);
  const getColor=(list,name)=>list.find(x=>x[0]===name)?.[1]||'';
  function selectIn(root,button){root.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed','false'));button.setAttribute('aria-pressed','true');}
  function addSwatches(id,list,key){
@@ -73,6 +79,8 @@ if(creator){
   if(state.eye==='Hétérochromie vert / marron'){eyeLeft='#31553c';eyeRight='#76513b';}
   avatar.style.setProperty('--eye',eyeLeft);avatar.style.setProperty('--eye-left',eyeLeft);avatar.style.setProperty('--eye-right',eyeRight);
   avatar.dataset.texture=state.texture;avatar.dataset.length=state.length;avatar.dataset.style=state.style;
+  // Keep each customization channel attached to its own independent layer.
+  avatar.dataset.skinTone=state.skin;avatar.dataset.eyeColor=state.eye;avatar.dataset.hairColor=state.hair;
   document.getElementById('preview-summary').textContent='Teint '+state.skin.toLowerCase()+' · Yeux '+state.eye.toLowerCase()+' · Cheveux '+state.hair.toLowerCase();
   renderReview();
   status.textContent='Modifications non enregistrées';
