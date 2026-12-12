@@ -112,6 +112,20 @@ if(creator){
   try{localStorage.setItem('veilOfThornsAppearance',JSON.stringify(state));status.textContent='Apparence enregistrée sur cet appareil.';}
   catch(e){status.textContent='La sauvegarde locale est indisponible sur cet appareil.';}
  });
+ const randomButton=document.createElement('button');
+ randomButton.type='button';randomButton.className='button';randomButton.id='random-appearance';randomButton.textContent='Générer une apparence';
+ document.querySelector('.creator-footer').insertBefore(randomButton,document.querySelector('.creator-footer-right'));
+ randomButton.addEventListener('click',()=>{
+  const pick=list=>list[Math.floor(Math.random()*list.length)];
+  state.skin=pick(palettes.skin)[0];
+  state.eye=pick(eyes)[0];
+  state.hair=pick(palettes.hair)[0];
+  state.texture=pick(Object.keys(styles));
+  state.length=pick(['courts','mi-longs','longs']);
+  state.style=pick(styles[state.texture]);
+  applyState();
+  status.textContent='Nouvelle combinaison générée — pensez à enregistrer.';
+ });
  document.getElementById('reset-appearance').addEventListener('click',()=>{
   Object.assign(state,{skin:'Porcelaine',eye:'Noisette clair',hair:'Platine',texture:'lisses',length:'longs',style:'Détachés'});
   try{localStorage.removeItem('veilOfThornsAppearance');}catch(e){}
