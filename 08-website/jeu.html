@@ -12,29 +12,40 @@
   <header class="creator-heading"><p class="eyebrow">Création du personnage</p><h1>Votre héroïne</h1><p>Personnalisez son apparence. Son histoire, sa personnalité et ses réactions restent inchangées.</p></header>
   <div class="creator-workspace">
     <aside class="hero-preview" aria-label="Aperçu stylisé du personnage">
-      <div class="preview-glow"></div><svg class="avatar" id="avatar" viewBox="0 0 600 760" role="img" aria-label="Portrait personnalisable de l’héroïne, de la tête à la taille">
+      <div class="preview-glow"></div><svg class="avatar" id="avatar" data-model="paper-doll" data-version="1" viewBox="0 0 600 760" role="img" aria-label="Portrait personnalisable de l’héroïne, de la tête à la taille">
   <defs>
     <linearGradient id="skinLight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0df" stop-opacity=".24"/><stop offset=".52" stop-color="#fff0df" stop-opacity="0"/><stop offset="1" stop-color="#3b1e20" stop-opacity=".25"/></linearGradient>
     <linearGradient id="skinShadow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4a2827" stop-opacity=".2"/><stop offset=".5" stop-color="#fff0df" stop-opacity=".06"/><stop offset="1" stop-color="#4a2827" stop-opacity=".18"/></linearGradient>
     <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#c9b9a7"/><stop offset=".48" stop-color="#f0e5d7"/><stop offset="1" stop-color="#b9a591"/></linearGradient>
   </defs>
-  <g id="hair-back" fill="var(--hair)">
+  <g id="layer-hair-back" data-layer="hair-back" fill="var(--hair)">
     <path class="hair-long" d="M170 260 Q145 145 210 72 Q260 15 330 34 Q426 43 450 130 Q468 196 438 310 L454 630 Q420 684 380 691 L210 691 Q174 659 166 601 L174 390Z"/>
     <path class="hair-medium" d="M170 260 Q145 145 210 72 Q260 15 330 34 Q426 43 450 130 Q468 196 438 310 L443 510 Q410 554 380 548 L210 548 Q174 525 166 490 L174 390Z"/>
     <path class="hair-short" d="M170 260 Q145 145 210 72 Q260 15 330 34 Q426 43 450 130 Q468 196 438 310 L438 414 Q405 455 380 449 L210 449 Q174 425 166 390Z"/>
   </g>
+  <g id="layer-body" data-layer="body">
   <path id="torso" d="M242 407 Q214 414 177 430 Q122 453 91 510 L54 760 H546 L509 510 Q478 453 423 430 Q386 414 358 407Z" fill="var(--skin)"/>
   <path d="M242 407 Q214 414 177 430 Q122 453 91 510 L54 760 H546 L509 510 Q478 453 423 430 Q386 414 358 407Z" fill="url(#skinShadow)"/>
+  </g>
+  <g id="layer-clothing" data-layer="clothing">
   <path id="clothing" d="M232 421 Q257 446 300 449 Q343 446 368 421 Q405 432 437 461 Q459 485 472 540 L494 760 H106 L128 540 Q141 485 163 461 Q195 432 232 421Z" fill="url(#cloth)" stroke="#8f7769" stroke-opacity=".55" stroke-width="2"/>
   <path d="M232 421 Q246 468 300 485 Q354 468 368 421" fill="none" stroke="#9e8978" stroke-width="3" opacity=".7"/>
   <path d="M300 486 L300 760" stroke="#fff9ee" stroke-opacity=".32" stroke-width="2"/>
+  </g>
+  <g id="layer-neck" data-layer="neck">
   <path id="neck" d="M257 332 L257 432 Q300 464 343 432 L343 332Z" fill="var(--skin)"/>
   <path d="M257 332 L257 432 Q300 464 343 432 L343 332Z" fill="url(#skinLight)"/>
+  </g>
+  <g id="layer-ears" data-layer="ears">
   <path id="ear-left" d="M190 220 Q163 205 164 247 Q167 282 194 286Z" fill="var(--skin)"/>
   <path id="ear-right" d="M410 220 Q437 205 436 247 Q433 282 406 286Z" fill="var(--skin)"/>
+  </g>
+  <g id="layer-face" data-layer="face">
   <path id="face" d="M188 155 Q196 80 300 78 Q404 80 412 155 L404 263 Q395 329 342 369 Q321 384 300 384 Q279 384 258 369 Q205 329 196 263Z" fill="var(--skin)"/>
   <path d="M188 155 Q196 80 300 78 Q404 80 412 155 L404 263 Q395 329 342 369 Q321 384 300 384 Q279 384 258 369 Q205 329 196 263Z" fill="url(#skinLight)"/>
   <path d="M194 247 Q202 321 256 361 M406 247 Q398 321 344 361" fill="none" stroke="#6b3f36" stroke-opacity=".16" stroke-width="5"/>
+  </g>
+  <g id="layer-features" data-layer="features">
   <g id="face-details" stroke-linecap="round" stroke-linejoin="round">
     <path d="M211 205 Q239 184 270 202 Q242 192 214 212Z M329 202 Q360 184 389 205 L386 212 Q358 192 330 202Z" fill="#49302b"/>
     <path d="M210 238 Q238 215 272 239 Q242 262 210 238Z M328 239 Q362 215 390 238 Q358 262 328 239Z" fill="#f3e7dd" stroke="#39272a" stroke-width="3"/>
@@ -48,7 +59,7 @@
     <path d="M267 337 Q283 326 300 333 Q317 326 333 337 Q317 354 300 353 Q283 354 267 337Z" fill="#a65f60" stroke="#633b3b" stroke-width="2"/>
     <path d="M273 337 Q288 335 300 340 Q312 335 327 337" fill="none" stroke="#e8b3a0" stroke-width="2"/>
   </g>
-  <g id="hair-front" fill="var(--hair)">
+  <g id="layer-hair-front" data-layer="hair-front" fill="var(--hair)">
     <path d="M177 222 Q157 104 224 54 Q274 13 341 38 Q414 58 430 131 Q439 178 421 228 Q409 187 390 159 Q366 127 342 113 Q307 149 254 154 Q216 160 188 197Z"/>
     <path d="M188 166 Q215 117 258 101 Q278 91 300 89 Q273 119 269 157 Q234 164 203 207Z" opacity=".96"/>
     <path d="M413 166 Q386 117 342 101 Q322 91 300 89 Q327 119 331 157 Q366 164 397 207Z" opacity=".96"/>
