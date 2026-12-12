@@ -33,6 +33,18 @@ if(creator){
  };
  const state={skin:'Porcelaine',eye:'Noisette clair',hair:'Platine',texture:'lisses',length:'longs',style:'Détachés'};
  const avatar=document.getElementById('avatar');
+ // Load the illustrated base when its asset is present; keep the vector fallback until then.
+ const preview=avatar.closest('.hero-preview');
+ const illustrated=document.createElement('img');
+ illustrated.className='avatar avatar-illustrated';
+ illustrated.alt='Modèle illustré de l’héroïne';
+ illustrated.decoding='async';
+ illustrated.hidden=true;
+ illustrated.addEventListener('load',()=>{illustrated.hidden=false;avatar.hidden=true;});
+ illustrated.addEventListener('error',()=>{illustrated.hidden=true;avatar.hidden=false;});
+ illustrated.src='assets/images/heroine-base.webp';
+ preview.insertBefore(illustrated,avatar);
+
  const status=document.getElementById('save-status');
  // Paper-doll rig: every visual part shares the same SVG coordinate system.
  const layerNames=['hair-back','body','clothing','neck','ears','face','features','irises','hair-front'];
