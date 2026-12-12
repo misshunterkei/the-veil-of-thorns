@@ -303,3 +303,27 @@ nav a.active{opacity:1;color:#f0dfc5}
 .hero-preview .avatar[data-style="Chignon bas"] #hair-back{filter:drop-shadow(0 22px 0 var(--hair))}
 .hero-preview .avatar[data-style="Chignon haut flou"] #hair-front{transform:translateY(-13px) scale(1.02)}
 @media(max-width:760px){.hero-preview .avatar{width:min(94%,440px);top:1%;max-height:calc(100% - 125px)}}
+
+
+/* Paper-doll rig v1: common 600x760 canvas, independent ordered layers */
+.hero-preview .avatar{display:block;position:absolute;z-index:1;left:50%;top:2%;width:min(92%,500px);height:auto;max-height:calc(100% - 150px);transform:translateX(-50%);overflow:visible;filter:drop-shadow(0 15px 20px rgba(0,0,0,.2))}
+.hero-preview .avatar [data-layer]{transition:opacity .18s ease,filter .18s ease}
+.hero-preview .avatar #layer-hair-back{isolation:isolate}
+.hero-preview .avatar #layer-body,.hero-preview .avatar #layer-neck,.hero-preview .avatar #layer-ears,.hero-preview .avatar #layer-face{transition:filter .18s ease}
+.hero-preview .avatar #layer-irises ellipse:first-child{fill:var(--eye-left,#b99a62)}
+.hero-preview .avatar #layer-irises ellipse:nth-child(2){fill:var(--eye-right,var(--eye-left,#b99a62))}
+.hero-preview .avatar #layer-hair-back,.hero-preview .avatar #layer-hair-front{fill:var(--hair)}
+.hero-preview .avatar #layer-body #torso,.hero-preview .avatar #layer-neck path,.hero-preview .avatar #layer-ears path,.hero-preview .avatar #layer-face path:first-child{fill:var(--skin)}
+/* Hair texture is currently represented by its own rig setting; do not fake a new hairstyle with shadows. */
+.hero-preview .avatar[data-texture] #layer-hair-back{filter:none}
+.hero-preview .avatar[data-style] #layer-hair-back{filter:none}
+.creator-heading{position:relative;z-index:1}
+@media(max-width:760px){
+ .creator-heading{padding:34px 22px 24px}
+ .creator-heading h1{font-size:clamp(39px,10vw,52px);line-height:1}
+ .creator-heading>p:last-child{max-width:38rem;margin:0 auto;font-size:17px;line-height:1.45}
+ .creator-workspace{width:min(94vw,560px);gap:18px}
+ .hero-preview{min-height:clamp(490px,128vw,620px)}
+ .hero-preview .avatar{width:min(94%,450px);top:1%;max-height:calc(100% - 130px)}
+ .preview-caption{left:18px;right:18px;bottom:22px}
+}
